@@ -18,6 +18,7 @@ time: prospecção, atendimento, cobrança, conteúdo e análise de dados.
 |---|---|
 | [cacador-de-cases](https://github.com/estrategistaemgrowth/cacador-de-cases) | Dois agentes para o Claude Code que transformam notícia do dia em post de LinkedIn e carrossel de Instagram, para qualquer nicho |
 | [skill-auditoria-copy-epsaar](https://github.com/estrategistaemgrowth/skill-auditoria-copy-epsaar) | Skill que audita anúncio, texto e landing page pelo framework E-PSAAR e mostra onde a copy perde a venda |
+| [skill-seguranca-brecha](https://github.com/estrategistaemgrowth/skill-seguranca-brecha) | Skill que audita, corrige e entrega relatório de segurança de app, site e SaaS feito com IA, pelo Método BRECHA |
 | [skill-veredito-design](https://github.com/estrategistaemgrowth/skill-veredito-design) | Skill que diz por que uma arte não vende, entrega a versão corrigida e roteiriza reels de ruim vs bom |
 | [escritorio-virtual-3d-agentes](https://github.com/estrategistaemgrowth/escritorio-virtual-3d-agentes) | Escritório 3D em um HTML só que mostra seus agentes de IA trabalhando ([demonstração](https://estrategistaemgrowth.github.io/escritorio-virtual-3d-agentes/)) |
 | [jurix-desktop](https://github.com/estrategistaemgrowth/jurix-desktop) | Jurix no computador (Windows e Mac) com a IA da assinatura do próprio usuário |
